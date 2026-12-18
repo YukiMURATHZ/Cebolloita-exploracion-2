@@ -1,1 +1,3 @@
-# Cebolloita-exploracion-2
+# Cebolloita-exploracion-
+
+machine learning para pred=ecir Juegos 
